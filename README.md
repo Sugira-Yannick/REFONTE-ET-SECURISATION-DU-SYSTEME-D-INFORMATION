@@ -76,3 +76,7 @@ Chaque brique a son propre dossier technique :
 index.html   rapport complet (version direction)
 Images/      schémas d'architecture et captures de validation
 ```
+
+## Licence
+
+Documentation sous licence [CC BY-NC-SA 4.0](LICENSE).
