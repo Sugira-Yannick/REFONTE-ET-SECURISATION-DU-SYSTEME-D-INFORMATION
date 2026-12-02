@@ -377,7 +377,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 
         <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin: 2rem 0;">
             <div>
-                <h3 style="color:#ef4444;">📉 Faiblesses techniques</h3>
+                <h3 style="color:#ef4444;">Faiblesses techniques</h3>
                 <ul style="list-style-type: none;">
                     <li style="margin: 1rem 0;">🔴 <strong>Architecture réseau non segmentée</strong> : pas de séparation entre LAN, serveurs et DMZ</li>
                     <li style="margin: 1rem 0;">🔴 <strong>Plan d'adressage unique</strong> : un seul réseau /24 pour tous les équipements</li>
@@ -389,7 +389,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
                 </ul>
             </div>
             <div>
-                <h3 style="color:#ef4444;">⚠️ Risques métier</h3>
+                <h3 style="color:#ef4444;">Risques métier</h3>
                 <ul style="list-style-type: none;">
                     <li style="margin: 1rem 0;">🔴 <strong>Surface d'attaque maximale</strong> : un pirate ayant accès à un poste peut atteindre tous les serveurs</li>
                     <li style="margin: 1rem 0;">🔴 <strong>Indisponibilité du site e-commerce</strong> : pas de résilience, perte de chiffre d'affaires</li>
@@ -434,7 +434,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
     <div class="slide-content">
         
         <!-- 1.2.1. Architecture réseau (inchangée) -->
-        <h3>1.2.1. Une architecture réseau robuste et segmentée 🔒</h3>
+        <h3>1.2.1. Une architecture réseau robuste et segmentée</h3>
         <table>
             <tr><th>Élément</th><th>Réalisation</th><th>Bénéfice</th></tr>
             <tr><td><strong>Pare-feu central</strong></td><td>OPNsense avec 4 interfaces (WAN, LAN, SRV, DMZ)</td><td>Contrôle total des flux</td></tr>
@@ -443,7 +443,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
         </table>
 
         <!-- 1.2.2. Services exposés DMZ (PUBLIC) -->
-        <h3>1.2.2. Services exposés (DMZ) 🌐</h3>
+        <h3>1.2.2. Services exposés (DMZ)</h3>
         <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; margin: 1.5rem 0;">
             
             <div style="background:linear-gradient(145deg, #0d0d1e 0%, #12122a 100%); border:1px solid rgba(74,242,200,.18); border-radius: 24px; padding: 1.5rem; display: flex; align-items: center; gap: 1rem; box-shadow:0 15px 25px -10px rgba(239,68,68,0.2);">
@@ -474,7 +474,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
         <p><strong>👉 Bénéfice :</strong> Isolation stricte des services publics - un attaquant ne peut pas pivoter vers les serveurs internes.</p>
 
         <!-- 1.2.3. Services internes (SRV) ⚙️ (ancien 1.2.2) -->
-        <h3>1.2.3. Services internes (SRV) ⚙️</h3>
+        <h3>1.2.3. Services internes (SRV)</h3>
         <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; margin: 1.5rem 0;">
             
             <div style="background:linear-gradient(145deg, #0d0d1e 0%, #0d0d1e 100%); border:1px solid rgba(74,242,200,.18); border-radius: 24px; padding: 1.5rem; display: flex; align-items: center; gap: 1rem; box-shadow:0 15px 25px -10px rgba(102,126,234,0.2);">
@@ -545,7 +545,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
         <p><strong>👉 Bénéfice :</strong> Des outils modernes, centralisés et sécurisés pour toute l'infrastructure.</p>
 
         <!-- 1.2.4. Utilisateurs des services internes (LAN) 👥 -->
-        <h3>1.2.4. Utilisateurs des services internes (LAN) 👥</h3>
+        <h3>1.2.4. Utilisateurs des services internes (LAN)</h3>
         <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; margin: 1.5rem 0;">
             
             <div style="background:linear-gradient(145deg, #0d0d1e 0%, #0d0d1e 100%); border:1px solid rgba(74,242,200,.18); border-radius: 24px; padding: 1.5rem; display: flex; align-items: center; gap: 1rem; box-shadow:0 15px 25px -10px rgba(14,165,233,0.2);">
