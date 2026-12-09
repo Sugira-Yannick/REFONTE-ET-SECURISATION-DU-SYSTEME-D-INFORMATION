@@ -1,3 +1,5 @@
+![Refonte et sécurisation du système d'information](https://repository-images.githubusercontent.com/1160345155/bc2666a3-2f84-45cf-a32b-dfee3063af97)
+
 # Refonte et sécurisation du système d'information
 
 Audit puis refonte complète du SI d'une PME e-commerce fictive, **Ouzbek Global** : nouvelle architecture réseau, quinze serveurs, sauvegarde, supervision et rapport destiné à la direction.
