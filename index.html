@@ -740,7 +740,8 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
     <div class="slide-content">
         <table>
             <tr><th>Serveur</th><th>Rôle</th><th>Adresse IP</th><th>Zone</th></tr>
-            <tr><td>SRV-ADC</td><td>Active Directory / DNS</td><td>172.16.11.15</td><td>SRV</td></tr>
+            <tr><td>SRV-PDC</td><td>Active Directory / DNS (principal)</td><td>172.16.11.1</td><td>SRV</td></tr>
+            <tr><td>SRV-ADC</td><td>Active Directory / DNS (secondaire)</td><td>172.16.11.15</td><td>SRV</td></tr>
             <tr><td>SRV-DHCP</td><td>Serveur DHCP (Kea)</td><td>172.16.11.2</td><td>SRV</td></tr>
             <tr><td>SRV-SQL</td><td>Base de données MariaDB</td><td>172.16.11.5</td><td>SRV</td></tr>
             <tr><td>SRV-NEXTCLOUD</td><td>Nextcloud</td><td>172.16.11.6</td><td>SRV</td></tr>
@@ -751,8 +752,8 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
             <tr><td>SRV-ELK</td><td>ELK Stack (logs)</td><td>172.16.11.11</td><td>SRV</td></tr>
             <tr><td>SRV-VEEAM</td><td>Veeam Backup</td><td>172.16.11.14</td><td>SRV</td></tr>
             <tr><td>SRV-IMMU</td><td>Hardened Repository</td><td>172.16.11.13</td><td>SRV</td></tr>
-            <tr><td>SRV-WEB-DMZ</td><td>Serveur web (Apache)</td><td>172.16.11.8</td><td>DMZ</td></tr>
-            <tr><td>SRV-BASTION</td><td>Bastion Guacamole</td><td>172.16.11.9</td><td>DMZ</td></tr>
+            <tr><td>SRV-WEB-DMZ</td><td>Serveur web (Apache)</td><td>dans 172.16.11.32/28</td><td>DMZ</td></tr>
+            <tr><td>SRV-BASTION</td><td>Bastion Guacamole</td><td>172.16.11.33</td><td>DMZ</td></tr>
             <tr><td>SRV-MAIL-DMZ</td><td>Postfix (relais)</td><td>172.16.11.37</td><td>DMZ</td></tr>
             <tr><td>SRV-WLC</td><td>Contrôleur Wi-Fi <span class="badge-plus">PLUS</span></td><td>172.16.11.20</td><td>SRV</td></tr>
         </table>
@@ -1128,9 +1129,9 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
             <li>Audit Lynis : score 97/100</li>
         </ul>
         <div class="image-container">
-            <img src="Images/tunnel_ssh_actif.png" alt="Tunnel SSH actif" style="width: 100%; height: auto; display: block;">
+            <img src="Images/tunnel_ssh_actif.png" alt="Service systemd du tunnel SSH" style="width: 100%; height: auto; display: block;">
             <div class="image-caption">
-                Tunnel SSH actif (mailuser)
+                Service systemd du tunnel SSH vers MariaDB, en cours de démarrage
             </div>
         </div>
     </div>
@@ -1536,7 +1537,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
         <p><strong>Règle d'or :</strong> Aucun accès direct depuis l'extérieur vers les serveurs internes (LAN/SRV). Tout accès passe par le bastion.</p>
 
         <pre style="background:#0d0d1e; padding:1rem;">
-INTERNET → [WAN] → OPNSENSE → [DMZ] → BASTION (172.16.11.9) → [SSH/RDP] → SRV/LAN
+INTERNET → [WAN] → OPNSENSE → [DMZ] → BASTION (172.16.11.33) → [SSH/RDP] → SRV/LAN
         </pre>
 
         <h3>7.2.2. ÉTAPES DU PARCOURS ADMIN</h3>
@@ -1565,7 +1566,7 @@ INTERNET → [WAN] → OPNSENSE → [DMZ] → BASTION (172.16.11.9) → [SSH/RDP
             <tr><th>Source</th><th>Destination</th><th>Port</th><th>Action</th></tr>
             <tr><td>WAN (admin)</td><td>DMZ (bastion)</td><td>443</td><td>✅ AUTORISÉ</td></tr>
             <tr><td>WAN (admin)</td><td>SRV/LAN</td><td>tous</td><td>❌ BLOQUÉ</td></tr>
-            <tr><td>DMZ (bastion)</td><td>SRV</td><td>22, 3389</td><td>✅ AUTORISÉ (proxy)</td></tr>
+            <tr><td>DMZ (bastion)</td><td>SRV</td><td>22, 2222, 3389</td><td>✅ AUTORISÉ (proxy)</td></tr>
             <tr><td>DMZ (bastion)</td><td>LAN</td><td>tous</td><td>❌ BLOQUÉ (anti-pivot)</td></tr>
         </table>
 
