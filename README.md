@@ -6,6 +6,9 @@ Audit puis refonte complète du SI d'une PME e-commerce fictive, **Ouzbek Global
 
 **Rapport en ligne :** https://sugira-yannick.github.io/REFONTE-ET-SECURISATION-DU-SYSTEME-D-INFORMATION/
 
+**Anatomy interactive :** https://sugira-yannick.github.io/REFONTE-ET-SECURISATION-DU-SYSTEME-D-INFORMATION/Refonte_SI_Anatomy.html
+30 briques en 8 zones, 8 trajets simulés et des captures reconstituées, du pare-feu à la sauvegarde.
+
 | | |
 |---|---|
 | Cadre | Projet de groupe AFCI, 4 administrateurs |
@@ -75,8 +78,9 @@ Chaque brique a son propre dossier technique :
 ## Contenu du dépôt
 
 ```text
-index.html   rapport complet (version direction)
-Images/      schémas d'architecture et captures de validation
+index.html                rapport complet (version direction)
+Refonte_SI_Anatomy.html   Anatomy interactive du SI
+Images/                   schémas d'architecture et captures de validation
 ```
 
 ## Licence
