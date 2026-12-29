@@ -4,7 +4,7 @@
 <meta name="robots" content="noindex">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ouzbek Global · Refonte SI · Rapport direction · 35 slides · Note 19/20</title>
+    <title>Refonte et sécurisation du système d'information · Ouzbek Global</title>
     <style>
         * {
             margin: 0;
@@ -40,16 +40,6 @@
             position: relative;
         }
 
-        .slide-header::before {
-            content: "⚡";
-            position: absolute;
-            right: -20px;
-            bottom: -20px;
-            font-size: 8rem;
-            opacity: 0.1;
-            transform: rotate(-10deg);
-        }
-
         .slide-header h2 {
             font-size: 2.2rem;
             font-weight: 700;
@@ -74,10 +64,6 @@
             font-weight: 700;
             color: #1b4a6b;
             margin: 1.8rem 0 1rem 0;
-            background: linear-gradient(135deg, #1b4a6b 0%, #667eea 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
         }
 
         h4 {
@@ -306,7 +292,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 <!-- ==================== SLIDE 1 – HEADER ÉQUIPE ==================== -->
 <section class="slide">
     <div class="slide-header">
-        <h2>REFONTE ET SÉCURISATION DU SYSTÈME D'INFORMATION</h2>
+        <h1>Refonte et sécurisation du système d'information</h1>
         <div class="slide-subtitle">Ouzbek Global · Rapport d'architecture · Version Direction</div>
         <div class="meta-grid">
             <div class="meta-item"><span class="meta-label">Date</span><span class="meta-value">17 février 2026</span></div>
@@ -316,6 +302,14 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
             <div class="meta-item"><span class="meta-label">Domaine</span><span class="meta-value">ouzbek.global</span></div>
         </div>
     </div>
+</section>
+
+<!-- ==================== SLIDE 2 – SYNTHÈSE EXÉCUTIVE ==================== -->
+<section class="slide">
+    <div class="slide-header">
+        <h2>SYNTHÈSE EXÉCUTIVE</h2>
+        <div class="slide-subtitle">Contexte, défis et objectifs stratégiques</div>
+    </div>
     <div class="slide-content">
         <div class="image-container">
             <img src="Images/logo_equipe.PNG" alt="Logo Ouzbek Global et photo équipe projet" style="width: 100%; height: auto; display: block;">
@@ -324,16 +318,6 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
         <div style="font-size:1.4rem; font-style:italic; color:#06b6d4; text-align:center; padding:2rem; background:#0d0d1e; border-radius:30px;">
             “Une infrastructure moderne, sécurisée et conforme, pensée pour la croissance et la résilience.”
         </div>
-    </div>
-</section>
-
-<!-- ==================== SLIDE 2 – SYNTHÈSE EXÉCUTIVE ==================== -->
-<section class="slide">
-    <div class="slide-header">
-        <h2>1. SYNTHÈSE EXÉCUTIVE</h2>
-        <div class="slide-subtitle">Contexte, défis et objectifs stratégiques</div>
-    </div>
-    <div class="slide-content">
         <div class="section-intro">
             <strong>🎯 Le défi :</strong> Ouzbek Global, entreprise de vente en ligne d'articles de sport en forte croissance, devait faire face à plusieurs défis majeurs.
         </div>
@@ -361,7 +345,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 <!-- ==================== SLIDE 3 – ARCHITECTURE INITIALE (PROBLÈME) ==================== -->
 <section class="slide">
     <div class="slide-header" style="background:linear-gradient(105deg, rgba(239,68,68,.16) 0%, rgba(239,68,68,.16) 100%);">
-        <h2>2. ARCHITECTURE INITIALE</h2>
+        <h2>ARCHITECTURE INITIALE</h2>
         <div class="slide-subtitle">L'existant : une infrastructure non segmentée et à risques</div>
     </div>
     <div class="slide-content">
@@ -429,13 +413,13 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 <!-- ==================== SLIDE 3 – CE QUI A ÉTÉ RÉALISÉ (NOUVELLE STRUCTURE) ==================== -->
 <section class="slide">
     <div class="slide-header">
-        <h2>1.2. CE QUI A ÉTÉ RÉALISÉ</h2>
+        <h2>CE QUI A ÉTÉ RÉALISÉ</h2>
         <div class="slide-subtitle">Une infrastructure complète, segmentée et sécurisée</div>
     </div>
     <div class="slide-content">
         
         <!-- 1.2.1. Architecture réseau (inchangée) -->
-        <h3>1.2.1. Une architecture réseau robuste et segmentée</h3>
+        <h3>Une architecture réseau robuste et segmentée</h3>
         <table>
             <tr><th>Élément</th><th>Réalisation</th><th>Bénéfice</th></tr>
             <tr><td><strong>Pare-feu central</strong></td><td>OPNsense avec 4 interfaces (WAN, LAN, SRV, DMZ)</td><td>Contrôle total des flux</td></tr>
@@ -444,7 +428,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
         </table>
 
         <!-- 1.2.2. Services exposés DMZ (PUBLIC) -->
-        <h3>1.2.2. Services exposés (DMZ)</h3>
+        <h3>Services exposés (DMZ)</h3>
         <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; margin: 1.5rem 0;">
             
             <div style="background:linear-gradient(145deg, #0d0d1e 0%, #12122a 100%); border:1px solid rgba(74,242,200,.18); border-radius: 24px; padding: 1.5rem; display: flex; align-items: center; gap: 1rem; box-shadow:0 15px 25px -10px rgba(239,68,68,0.2);">
@@ -475,11 +459,11 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
         <p><strong>👉 Bénéfice :</strong> Isolation stricte des services publics - un attaquant ne peut pas pivoter vers les serveurs internes.</p>
 
         <!-- 1.2.3. Services internes (SRV) ⚙️ (ancien 1.2.2) -->
-        <h3>1.2.3. Services internes (SRV)</h3>
+        <h3>Services internes (SRV)</h3>
         <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; margin: 1.5rem 0;">
             
             <div style="background:linear-gradient(145deg, #0d0d1e 0%, #0d0d1e 100%); border:1px solid rgba(74,242,200,.18); border-radius: 24px; padding: 1.5rem; display: flex; align-items: center; gap: 1rem; box-shadow:0 15px 25px -10px rgba(102,126,234,0.2);">
-                <div style="font-size: 2.5rem; font-weight: 800; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; min-width: 70px; text-align: center;">AD</div>
+                <div style="font-size: 2.5rem; font-weight: 800; color:#0d0d1e; min-width: 70px; text-align: center;">AD</div>
                 <div>
                     <div style="font-weight: 700; font-size: 1.2rem;">Active Directory</div>
                     <div style="font-size: 0.9rem; color:#9aa8ba;">Annuaire & authentification centralisée</div>
@@ -487,7 +471,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
             </div>
             
             <div style="background:linear-gradient(145deg, #0d0d1e 0%, #0d0d1e 100%); border:1px solid rgba(74,242,200,.18); border-radius: 24px; padding: 1.5rem; display: flex; align-items: center; gap: 1rem; box-shadow:0 15px 25px -10px rgba(102,126,234,0.2);">
-                <div style="font-size: 2.5rem; font-weight: 800; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; min-width: 70px; text-align: center;">DHCP</div>
+                <div style="font-size: 2.5rem; font-weight: 800; color:#0d0d1e; min-width: 70px; text-align: center;">DHCP</div>
                 <div>
                     <div style="font-weight: 700; font-size: 1.2rem;">Kea</div>
                     <div style="font-size: 0.9rem; color:#9aa8ba;">Attribution automatique des IP</div>
@@ -495,7 +479,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
             </div>
             
             <div style="background:linear-gradient(145deg, #0d0d1e 0%, #0d0d1e 100%); border:1px solid rgba(74,242,200,.18); border-radius: 24px; padding: 1.5rem; display: flex; align-items: center; gap: 1rem; box-shadow:0 15px 25px -10px rgba(102,126,234,0.2);">
-                <div style="font-size: 2.5rem; font-weight: 800; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; min-width: 70px; text-align: center;">SQL</div>
+                <div style="font-size: 2.5rem; font-weight: 800; color:#0d0d1e; min-width: 70px; text-align: center;">SQL</div>
                 <div>
                     <div style="font-weight: 700; font-size: 1.2rem;">MariaDB</div>
                     <div style="font-size: 0.9rem; color:#9aa8ba;">Bases de données centralisées</div>
@@ -503,7 +487,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
             </div>
             
             <div style="background:linear-gradient(145deg, #0d0d1e 0%, #0d0d1e 100%); border:1px solid rgba(74,242,200,.18); border-radius: 24px; padding: 1.5rem; display: flex; align-items: center; gap: 1rem; box-shadow:0 15px 25px -10px rgba(102,126,234,0.2);">
-                <div style="font-size: 2.5rem; font-weight: 800; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; min-width: 70px; text-align: center;">☁️</div>
+                <div style="font-size: 2.5rem; font-weight: 800; color:#0d0d1e; min-width: 70px; text-align: center;">☁️</div>
                 <div>
                     <div style="font-weight: 700; font-size: 1.2rem;">Nextcloud</div>
                     <div style="font-size: 0.9rem; color:#9aa8ba;">Plateforme collaborative</div>
@@ -511,7 +495,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
             </div>
             
             <div style="background:linear-gradient(145deg, #0d0d1e 0%, #0d0d1e 100%); border:1px solid rgba(74,242,200,.18); border-radius: 24px; padding: 1.5rem; display: flex; align-items: center; gap: 1rem; box-shadow:0 15px 25px -10px rgba(102,126,234,0.2);">
-                <div style="font-size: 2.5rem; font-weight: 800; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; min-width: 70px; text-align: center;">GLPI</div>
+                <div style="font-size: 2.5rem; font-weight: 800; color:#0d0d1e; min-width: 70px; text-align: center;">GLPI</div>
                 <div>
                     <div style="font-weight: 700; font-size: 1.2rem;">ITSM</div>
                     <div style="font-size: 0.9rem; color:#9aa8ba;">Gestion des incidents et inventaire</div>
@@ -519,7 +503,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
             </div>
             
             <div style="background:linear-gradient(145deg, #0d0d1e 0%, #0d0d1e 100%); border:1px solid rgba(74,242,200,.18); border-radius: 24px; padding: 1.5rem; display: flex; align-items: center; gap: 1rem; box-shadow:0 15px 25px -10px rgba(102,126,234,0.2);">
-                <div style="font-size: 2.5rem; font-weight: 800; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; min-width: 70px; text-align: center;">📧</div>
+                <div style="font-size: 2.5rem; font-weight: 800; color:#0d0d1e; min-width: 70px; text-align: center;">📧</div>
                 <div>
                     <div style="font-weight: 700; font-size: 1.2rem;">Dovecot</div>
                     <div style="font-size: 0.9rem; color:#9aa8ba;">Messagerie LAN</div>
@@ -527,7 +511,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
             </div>
             
             <div style="background:linear-gradient(145deg, #0d0d1e 0%, #0d0d1e 100%); border:1px solid rgba(74,242,200,.18); border-radius: 24px; padding: 1.5rem; display: flex; align-items: center; gap: 1rem; box-shadow:0 15px 25px -10px rgba(102,126,234,0.2);">
-                <div style="font-size: 2.5rem; font-weight: 800; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; min-width: 70px; text-align: center;">📞</div>
+                <div style="font-size: 2.5rem; font-weight: 800; color:#0d0d1e; min-width: 70px; text-align: center;">📞</div>
                 <div>
                     <div style="font-weight: 700; font-size: 1.2rem;">XiVO</div>
                     <div style="font-size: 0.9rem; color:#9aa8ba;">Téléphonie IP <span class="badge-plus">PLUS</span></div>
@@ -535,7 +519,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
             </div>
             
             <div style="background:linear-gradient(145deg, #0d0d1e 0%, #0d0d1e 100%); border:1px solid rgba(74,242,200,.18); border-radius: 24px; padding: 1.5rem; display: flex; align-items: center; gap: 1rem; box-shadow:0 15px 25px -10px rgba(102,126,234,0.2);">
-                <div style="font-size: 2.5rem; font-weight: 800; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; min-width: 70px; text-align: center;">📡</div>
+                <div style="font-size: 2.5rem; font-weight: 800; color:#0d0d1e; min-width: 70px; text-align: center;">📡</div>
                 <div>
                     <div style="font-weight: 700; font-size: 1.2rem;">WLC</div>
                     <div style="font-size: 0.9rem; color:#9aa8ba;">Contrôleur Wi-Fi <span class="badge-plus">PLUS</span></div>
@@ -546,7 +530,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
         <p><strong>👉 Bénéfice :</strong> Des outils modernes, centralisés et sécurisés pour toute l'infrastructure.</p>
 
         <!-- 1.2.4. Utilisateurs des services internes (LAN) 👥 -->
-        <h3>1.2.4. Utilisateurs des services internes (LAN)</h3>
+        <h3>Utilisateurs des services internes (LAN)</h3>
         <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; margin: 1.5rem 0;">
             
             <div style="background:linear-gradient(145deg, #0d0d1e 0%, #0d0d1e 100%); border:1px solid rgba(74,242,200,.18); border-radius: 24px; padding: 1.5rem; display: flex; align-items: center; gap: 1rem; box-shadow:0 15px 25px -10px rgba(14,165,233,0.2);">
@@ -618,7 +602,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 <!-- ==================== SLIDE 6 – LIVRÉ VS PROJET INITIAL ==================== -->
 <section class="slide">
     <div class="slide-header">
-        <h2>1.3. LIVRÉ VS PROJET INITIAL</h2>
+        <h2>LIVRÉ VS PROJET INITIAL</h2>
         <div class="slide-subtitle">Ce qui était demandé · Ce qui a été livré · Les PLUS</div>
     </div>
     <div class="slide-content">
@@ -642,10 +626,10 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
     </div>
 </section>
 
-<!-- ==================== SLIDE 6BIS – LES 2 "PLUS" DU PROJET ==================== -->
+<!-- ==================== SLIDE 6BIS – LES 2 « PLUS » DU PROJET ==================== -->
 <section class="slide">
     <div class="slide-header" style="background:linear-gradient(135deg, rgba(249,115,22,.16) 0%, rgba(249,115,22,.16) 100%);">
-        <h2>1.4. LES 2 "PLUS" DU PROJET</h2>
+        <h2>LES 2 « PLUS » DU PROJET</h2>
         <div class="slide-subtitle">Fonctionnalités non prévues, livrées en valeur ajoutée</div>
     </div>
     <div class="slide-content">
@@ -677,7 +661,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 <!-- ==================== SLIDE 7 – BÉNÉFICES GLOBAUX ==================== -->
 <section class="slide">
     <div class="slide-header">
-        <h2>1.5. BÉNÉFICES GLOBAUX</h2>
+        <h2>BÉNÉFICES GLOBAUX</h2>
         <div class="slide-subtitle">La valeur ajoutée pour Ouzbek Global</div>
     </div>
     <div class="slide-content">
@@ -707,11 +691,11 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 <!-- ==================== SLIDE 8 – ARCHITECTURE GLOBALE ==================== -->
 <section class="slide">
     <div class="slide-header">
-        <h2>2. ARCHITECTURE GLOBALE</h2>
+        <h2>ARCHITECTURE GLOBALE</h2>
         <div class="slide-subtitle">Une segmentation stricte en 4 zones</div>
     </div>
     <div class="slide-content">
-        <h3>2.1. SCHÉMA DE L'INFRASTRUCTURE CIBLE</h3>
+        <h3>SCHÉMA DE L'INFRASTRUCTURE CIBLE</h3>
         <div class="image-container">
             <img src="Images/Architecture-Cible.png" alt="Schéma architecture 4 zones WAN LAN SRV DMZ" style="width: 100%; height: auto; display: block;">
             <div class="image-caption">
@@ -720,7 +704,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
         </div>
         <p><strong>Principe :</strong> Aucun VLAN – la sécurité repose sur la <strong>segmentation par zones L3</strong> et les <strong>règles du firewall</strong>.</p>
         
-        <h3>2.2. PLAN D'ADRESSAGE IP</h3>
+        <h3>PLAN D'ADRESSAGE IP</h3>
         <table>
             <tr><th>Zone</th><th>Réseau</th><th>Masque</th><th>Passerelle OPNsense</th><th>Description</th></tr>
             <tr><td><strong>WAN</strong></td><td>192.168.255.0/24</td><td>255.255.255.0</td><td>192.168.255.27</td><td>Simulation Internet / FAI</td></tr>
@@ -734,7 +718,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 <!-- ==================== SLIDE 9 – ATTRIBUTION DES ADRESSES ==================== -->
 <section class="slide">
     <div class="slide-header">
-        <h2>2.2.2. Attribution des adresses</h2>
+        <h2>Attribution des adresses</h2>
         <div class="slide-subtitle">Plan d'adressage détaillé</div>
     </div>
     <div class="slide-content">
@@ -763,7 +747,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 <!-- ==================== SLIDE 10 – PRINCIPE DE SEGMENTATION ==================== -->
 <section class="slide">
     <div class="slide-header">
-        <h2>2.3. PRINCIPE DE SEGMENTATION</h2>
+        <h2>PRINCIPE DE SEGMENTATION</h2>
         <div class="slide-subtitle">Matrice des flux inter-zones</div>
     </div>
     <div class="slide-content">
@@ -790,7 +774,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 <!-- ==================== SLIDE 11 – ACTIVE DIRECTORY (CONTEXTE) ==================== -->
 <section class="slide">
     <div class="slide-header">
-        <h2>3.1.1. Contrôleur de domaine Active Directory</h2>
+        <h2>Contrôleur de domaine Active Directory</h2>
         <div class="slide-subtitle">SRV-PDC · Centralisation et sécurité des identités</div>
     </div>
     <div class="slide-content">
@@ -819,7 +803,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 <!-- ==================== SLIDE 12 – ACTIVE DIRECTORY (CONFIGURATION) ==================== -->
 <section class="slide">
     <div class="slide-header">
-        <h2>3.1.1.3. Architecture et justifications</h2>
+        <h2>Architecture et justifications</h2>
         <div class="slide-subtitle">SRV-ADC · Détails techniques</div>
     </div>
     <div class="slide-content">
@@ -847,7 +831,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 <!-- ==================== SLIDE 13 – DHCP (KEA) ==================== -->
 <section class="slide">
     <div class="slide-header">
-        <h2>3.1.2. Serveur DHCP (Kea)</h2>
+        <h2>Serveur DHCP (Kea)</h2>
         <div class="slide-subtitle">Attribution automatique et sécurisée des adresses IP</div>
     </div>
     <div class="slide-content">
@@ -868,19 +852,13 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
             <li><strong>Pare-feu UFW</strong> : ports 2222/tcp, 67/udp uniquement</li>
             <li><strong>Fail2ban</strong> : protection SSH et DHCP</li>
         </ul>
-        <div class="image-container">
-            <img src="Images/configuration_kea_fail2ban.PNG" alt="Configuration Kea et Fail2ban" style="width: 100%; height: auto; display: block;">
-            <div class="image-caption">
-                Configuration Kea + Fail2ban
-            </div>
-        </div>
     </div>
 </section>
 
 <!-- ==================== SLIDE 14 – BASE DE DONNÉES MARIADB ==================== -->
 <section class="slide">
     <div class="slide-header">
-        <h2>3.1.3. Serveur de base de données centralisé</h2>
+        <h2>Serveur de base de données centralisé</h2>
         <div class="slide-subtitle">MariaDB · Le cœur de données d'Ouzbek Global</div>
     </div>
     <div class="slide-content">
@@ -915,7 +893,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 <!-- ==================== SLIDE 15 – NEXTCLOUD ==================== -->
 <section class="slide">
     <div class="slide-header">
-        <h2>3.1.4. Serveur collaboratif Nextcloud</h2>
+        <h2>Serveur collaboratif Nextcloud</h2>
         <div class="slide-subtitle">Partage de fichiers, communication, intranet</div>
     </div>
     <div class="slide-content">
@@ -946,7 +924,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 <!-- ==================== SLIDE 16 – GLPI (ITSM) ==================== -->
 <section class="slide">
     <div class="slide-header">
-        <h2>3.1.5. Serveur ITSM (GLPI)</h2>
+        <h2>Serveur ITSM (GLPI)</h2>
         <div class="slide-subtitle">Gestion des incidents, demandes et inventaire</div>
     </div>
     <div class="slide-content">
@@ -967,19 +945,13 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
             <li>Répertoires de données hors DocumentRoot (/var/lib/glpi, /var/log/glpi)</li>
             <li>Agent GLPI déployé pour inventaire automatique</li>
         </ul>
-        <div class="image-container">
-            <img src="Images/dashboard_glpi.jpg" alt="Dashboard GLPI" style="width: 100%; height: auto; display: block;">
-            <div class="image-caption">
-                Dashboard GLPI 
-            </div>
-        </div>
     </div>
 </section>
 
 <!-- ==================== SLIDE 17 – MESSAGERIE LAN (DOVECOT) ==================== -->
 <section class="slide">
     <div class="slide-header">
-        <h2>3.1.6. Serveur de messagerie – partie LAN</h2>
+        <h2>Serveur de messagerie – partie LAN</h2>
         <div class="slide-subtitle">Dovecot · Stockage sécurisé des emails</div>
     </div>
     <div class="slide-content">
@@ -1006,7 +978,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 <!-- ==================== SLIDE 18 – TÉLÉPHONIE XIVO (ALLÉGÉE) ==================== -->
 <section class="slide">
     <div class="slide-header">
-        <h2>3.1.7. Téléphonie IP (XiVO) <span class="badge-plus">PLUS</span></h2>
+        <h2>Téléphonie IP (XiVO) <span class="badge-plus">PLUS</span></h2>
         <div class="slide-subtitle">Solution de communication interne</div>
     </div>
     <div class="slide-content">
@@ -1038,7 +1010,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 <!-- ==================== SLIDE 19 – PARE-FEU OPNSENSE ==================== -->
 <section class="slide">
     <div class="slide-header">
-        <h2>3.2.1. Pare-feu OPNsense</h2>
+        <h2>Pare-feu OPNsense</h2>
         <div class="slide-subtitle">Le cœur de la segmentation réseau</div>
     </div>
     <div class="slide-content">
@@ -1074,7 +1046,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 <!-- ==================== SLIDE 20 – SERVEUR WEB DMZ + BASTION ==================== -->
 <section class="slide">
     <div class="slide-header">
-        <h2>3.2.2 & 3.2.3 Services DMZ</h2>
+        <h2>Services DMZ</h2>
         <div class="slide-subtitle">Serveur web Apache · Bastion Guacamole</div>
     </div>
     <div class="slide-content">
@@ -1105,7 +1077,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 <!-- ==================== SLIDE 21 – MESSAGERIE DMZ (POSTFIX + TUNNEL SSH) ==================== -->
 <section class="slide">
     <div class="slide-header">
-        <h2>3.2.4. Serveur de messagerie – partie DMZ</h2>
+        <h2>Serveur de messagerie – partie DMZ</h2>
         <div class="slide-subtitle">Postfix + tunnel SSH · Isolation des données</div>
     </div>
     <div class="slide-content">
@@ -1140,7 +1112,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 <!-- ==================== SLIDE 22 – SUPERVISION ==================== -->
 <section class="slide">
     <div class="slide-header">
-        <h2>3.3.1. Supervision</h2>
+        <h2>Supervision</h2>
         <div class="slide-subtitle">Prometheus + Grafana · Visibilité temps réel</div>
     </div>
     <div class="slide-content">
@@ -1173,7 +1145,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 <!-- ==================== SLIDE 23 – CENTRALISATION DES LOGS (ELK) ==================== -->
 <section class="slide">
     <div class="slide-header">
-        <h2>3.3.2. Centralisation des logs</h2>
+        <h2>Centralisation des logs</h2>
         <div class="slide-subtitle">ELK Stack · Traçabilité et analyse</div>
     </div>
     <div class="slide-content">
@@ -1206,7 +1178,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 <!-- ==================== SLIDE 24 – SAUVEGARDE VEEAM 3-2-1-1-0 ==================== -->
 <section class="slide">
     <div class="slide-header">
-        <h2>3.3.3. Sauvegarde et restauration</h2>
+        <h2>Sauvegarde et restauration</h2>
         <div class="slide-subtitle">Veeam · Stratégie 3-2-1-1-0</div>
     </div>
     <div class="slide-content">
@@ -1242,7 +1214,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 <!-- ==================== SLIDE 25 – WI-FI PROFESSIONNEL (ALLÉGÉE) ==================== -->
 <section class="slide">
     <div class="slide-header">
-        <h2>3.3.4. Wi-Fi professionnel <span class="badge-plus">PLUS</span></h2>
+        <h2>Wi-Fi professionnel <span class="badge-plus">PLUS</span></h2>
         <div class="slide-subtitle">Mobilité sécurisée</div>
     </div>
     <div class="slide-content">
@@ -1268,11 +1240,11 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 <!-- ==================== SLIDE 26 – SÉCURITÉ TRANSVERSALE ==================== -->
 <section class="slide">
     <div class="slide-header">
-        <h2>4. SÉCURITÉ TRANSVERSALE</h2>
+        <h2>SÉCURITÉ TRANSVERSALE</h2>
         <div class="slide-subtitle">Durcissement, chiffrement, traçabilité</div>
     </div>
     <div class="slide-content">
-        <h3>4.1. Synthèse des mesures de durcissement</h3>
+        <h3>Synthèse des mesures de durcissement</h3>
         <table>
             <tr><th>Mesure</th><th>Application</th></tr>
             <tr><td><strong>Partitionnement séparé</strong></td><td>Tous Linux : /, /home, /tmp, /var, /var/log dédiés</td></tr>
@@ -1294,7 +1266,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 <!-- ==================== SLIDE 27 – PROTECTION + CHIFFREMENT ==================== -->
 <section class="slide">
     <div class="slide-header">
-        <h2>4.1.3 & 4.1.4. Protection et chiffrement</h2>
+        <h2>Protection et chiffrement</h2>
     </div>
     <div class="slide-content">
         <h3>Protection anti-bruteforce (Fail2ban)</h3>
@@ -1321,7 +1293,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 <!-- ==================== SLIDE 28 – GESTION DES ACCÈS ==================== -->
 <section class="slide">
     <div class="slide-header">
-        <h2>4.3. Gestion des accès</h2>
+        <h2>Gestion des accès</h2>
         <div class="slide-subtitle">Principe du moindre privilège</div>
     </div>
     <div class="slide-content">
@@ -1347,7 +1319,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 <!-- ==================== SLIDE 29 – TRAÇABILITÉ ET CONFORMITÉ ==================== -->
 <section class="slide">
     <div class="slide-header">
-        <h2>4.4 & 4.5. Traçabilité et conformité</h2>
+        <h2>Traçabilité et conformité</h2>
     </div>
     <div class="slide-content">
         <h3>Sources de logs centralisées (ELK)</h3>
@@ -1378,10 +1350,10 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 <!-- ==================== SLIDE 30 – BILAN ==================== -->
 <section class="slide">
     <div class="slide-header">
-        <h2>5. BILAN</h2>
+        <h2>BILAN</h2>
     </div>
     <div class="slide-content">
-        <h3>5.1. Ce qui a été livré</h3>
+        <h3>Ce qui a été livré</h3>
         <ul>
             <li>✅ Dossier d'architecture, plan d'adressage, cartographie des flux</li>
             <li>✅ Politique de filtrage pare-feu, dossier Bastion, dossier Wi-Fi</li>
@@ -1393,7 +1365,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
             <li>✅ Registre RGPD, dossier de recette, dossier d'exploitation</li>
         </ul>
 
-        <h3>5.2. Les "PLUS"</h3>
+        <h3>Les « PLUS »</h3>
         <ul>
             <li><strong>Téléphonie IP (XiVO)</strong> : non prévue, communications internes pro</li>
             <li><strong>Wi-Fi professionnel</strong> : mobilité sécurisée</li>
@@ -1406,7 +1378,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 <!-- ==================== SLIDE 31 – PERSPECTIVES D'ÉVOLUTION ==================== -->
 <section class="slide">
     <div class="slide-header">
-        <h2>5.3. Perspectives d'évolution</h2>
+        <h2>Perspectives d'évolution</h2>
         <div class="slide-subtitle">Amélioration continue</div>
     </div>
     <div class="slide-content">
@@ -1485,7 +1457,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 <!-- ==================== SLIDE 33 – PARCOURS UTILISATEURS ==================== -->
 <section class="slide">
     <div class="slide-header">
-        <h2>7.1. PARCOURS UTILISATEURS</h2>
+        <h2>PARCOURS UTILISATEURS</h2>
         <div class="slide-subtitle">Expérience collaborateur · LAN & Wi-Fi</div>
     </div>
     <div class="slide-content">
@@ -1493,7 +1465,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
             <strong>👥 Pour les collaborateurs :</strong> Un accès simple, transparent et sécurisé aux ressources, quel que soit leur poste de travail.
         </div>
 
-        <h3>7.1.1. PARCOURS LAN (postes fixes)</h3>
+        <h3>PARCOURS LAN (postes fixes)</h3>
         <table>
             <tr><th>Étape</th><th>Description</th><th>Bénéfice</th></tr>
             <tr><td><strong>1. Connexion réseau</strong></td><td>Le poste est connecté au réseau LAN (172.16.10.0/24)</td><td>Accès physique sécurisé</td></tr>
@@ -1507,7 +1479,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
             <p><strong>📊 Pour la direction :</strong> Réduction des tickets support (-60%), temps de travail optimisé.</p>
         </div>
 
-        <h3>7.1.2. PARCOURS WI-FI (mobilité)</h3>
+        <h3>PARCOURS WI-FI (mobilité)</h3>
         <table>
             <tr><th>Étape</th><th>Description</th><th>Sécurité</th></tr>
             <tr><td><strong>1. SSID unique</strong></td><td>Un seul réseau "Ouzbek-Global" pour tous</td><td>Simplicité d'usage</td></tr>
@@ -1525,7 +1497,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 <!-- ==================== SLIDE 34 – PARCOURS ADMINISTRATEUR ==================== -->
 <section class="slide">
     <div class="slide-header">
-        <h2>7.2. PARCOURS ADMINISTRATEUR</h2>
+        <h2>PARCOURS ADMINISTRATEUR</h2>
         <div class="slide-subtitle">Accès distant sécurisé · Bastion · Traçabilité</div>
     </div>
     <div class="slide-content">
@@ -1533,14 +1505,14 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
             <strong>🛡️ Pour les administrateurs :</strong> Un point d'entrée unique, sécurisé et tracé pour toute administration à distance.
         </div>
 
-        <h3>7.2.1. PRINCIPE GÉNÉRAL</h3>
+        <h3>PRINCIPE GÉNÉRAL</h3>
         <p><strong>Règle d'or :</strong> Aucun accès direct depuis l'extérieur vers les serveurs internes (LAN/SRV). Tout accès passe par le bastion.</p>
 
         <pre style="background:#0d0d1e; padding:1rem;">
 INTERNET → [WAN] → OPNSENSE → [DMZ] → BASTION (172.16.11.33) → [SSH/RDP] → SRV/LAN
         </pre>
 
-        <h3>7.2.2. ÉTAPES DU PARCOURS ADMIN</h3>
+        <h3>ÉTAPES DU PARCOURS ADMIN</h3>
         <table>
             <tr><th>Étape</th><th>Action</th><th>Sécurité</th></tr>
             <tr><td><strong>1. Connexion bastion</strong></td><td>HTTPS vers bastion.ouzbek.global</td><td>TLS 1.3, Fail2ban</td></tr>
@@ -1559,7 +1531,7 @@ INTERNET → [WAN] → OPNSENSE → [DMZ] → BASTION (172.16.11.33) → [SSH/RD
 <!-- ==================== SLIDE 35 – PARCOURS ADMIN (RÈGLES) ==================== -->
 <section class="slide">
     <div class="slide-header">
-        <h2>7.2.3. Règles de filtrage associées</h2>
+        <h2>Règles de filtrage associées</h2>
     </div>
     <div class="slide-content">
         <table>
@@ -1586,5 +1558,6 @@ INTERNET → [WAN] → OPNSENSE → [DMZ] → BASTION (172.16.11.33) → [SSH/RD
     Ouzbek Global · Rapport d'architecture · Version Direction
 </div>
 
+<script src="assets/mise-en-page.js"></script>
 </body>
 </html>
